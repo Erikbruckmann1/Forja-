@@ -1,0 +1,14 @@
+{
+  "name": "forja",
+  "version": "1.0.0",
+  "description": "Landing page de skin care masculino FORJA, organizada em Clean Architecture.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,13 @@
+:root {
+  color-scheme: dark;
+  --bg: #050303;
+  --ink: #f3eeea;
+  --mut: #b9aaa2;
+  --red: #e0401f;
+  --red-hover: #f0522f;
+  --org: #ff7a2e;
+  --deep: #5a0c06;
+  --font-display: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --gutter: max(5vw, 16px);
+}

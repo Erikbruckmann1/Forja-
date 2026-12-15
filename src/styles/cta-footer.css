@@ -1,0 +1,8 @@
+.cta { background: var(--red); color: #fff; }
+.cta .wrap { display: flex; justify-content: space-between; align-items: center; gap: 28px; flex-wrap: wrap; }
+.cta h2 { font-size: clamp(48px, 7vw, 96px); max-width: 11ch; }
+.cta .btn { background: #0a0505; color: #fff; }
+
+.footer { padding: 44px 0 56px; color: #a8988f; font-size: 15px; }
+.footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+.footer .logo { color: #fff; }

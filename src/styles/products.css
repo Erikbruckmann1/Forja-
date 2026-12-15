@@ -1,0 +1,18 @@
+.products h2 { font-size: clamp(48px, 6.5vw, 84px); background: linear-gradient(90deg, #fff 35%, #8e8e88); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.products__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+.products__head p { font-size: clamp(17px, 1.5vw, 20px); max-width: 52ch; margin: 18px 0 0; color: #e4dcd7; }
+
+.arrows { display: flex; gap: 16px; }
+.arr { width: 58px; height: 58px; border-radius: 50%; border: 0; display: grid; place-items: center; cursor: pointer; background: #fff; color: var(--red); }
+.arr--prev { background: #6d6866; color: #7a1408; }
+
+.rail { display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; margin-top: 56px; padding: 0 var(--gutter) 12px calc(var(--gutter) + max(0px, (100vw - 1240px) / 2)); scrollbar-width: none; }
+.rail::-webkit-scrollbar { display: none; }
+
+.card { flex: 0 0 min(560px, 84vw); scroll-snap-align: start; border-radius: 28px; overflow: hidden; background: #0d0908; border: 1px solid #1d1412; transition: border-color .3s; }
+.card:hover { border-color: #5a1a0c; }
+.card__art { aspect-ratio: 4 / 3; display: block; width: 100%; height: auto; object-fit: cover; }
+.card__info { padding: 24px 28px 30px; display: flex; justify-content: space-between; gap: 16px; align-items: flex-end; flex-wrap: wrap; }
+.card h3 { font-size: 38px; }
+.card small { display: block; color: var(--mut); font-size: 15px; margin-top: 6px; }
+.card__price { font: 600 22px var(--font-body); color: var(--org); white-space: nowrap; }

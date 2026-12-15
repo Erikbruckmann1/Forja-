@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FORJA skin care masculino</title>
+  <meta name="description" content="FORJA — skin care masculino de alta performance: limpeza, hidratação e defesa em três passos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/main.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <svg class="hero__bg" viewBox="0 0 1440 920" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="glow" cx="78%" cy="30%" r="70%" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#ff5a1f"/><stop offset=".35" stop-color="#b8240c"/><stop offset=".7" stop-color="#3a0603"/><stop offset="1" stop-color="#070202"/></radialGradient>
+        <linearGradient id="slope" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#070202" stop-opacity="0"/><stop id="s1" offset=".45" stop-color="#c22a0b"/><stop id="s2" offset=".8" stop-color="#ff6a2a"/><stop offset="1" stop-color="#ffd2b0"/></linearGradient>
+        <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#ffb070" stop-opacity="0"/><stop offset=".5" stop-color="#ffe7c4"/><stop offset="1" stop-color="#ff9a50" stop-opacity="0"/></linearGradient>
+        <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#050303" stop-opacity="0"/><stop offset="1" stop-color="#050303"/></linearGradient>
+        <linearGradient id="left" x1="0" x2="1"><stop offset="0" stop-color="#050101"/><stop offset=".55" stop-color="#050101" stop-opacity="0"/></linearGradient>
+        <linearGradient id="wall" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2a" stop-opacity="0"/><stop offset=".06" stop-color="#ff6a2a" stop-opacity=".32"/><stop offset=".4" stop-color="#ff6a2a" stop-opacity=".18"/><stop offset="1" stop-color="#ff6a2a" stop-opacity=".04"/></linearGradient>
+      </defs>
+      <rect width="1440" height="920" fill="url(#glow)"/>
+      <g id="light">
+        <rect x="1060" y="0" width="900" height="660" fill="url(#wall)"/>
+        <rect x="1040" y="0" width="180" height="660" fill="url(#beam)" opacity=".16"/>
+        <rect x="1120" y="0" width="22" height="660" fill="url(#beam)" opacity=".7"/>
+      </g>
+      <rect width="1440" height="920" fill="url(#left)"/>
+      <rect width="1440" height="920" fill="url(#fade)"/>
+    </svg>
+    <img class="hero__photo" src="assets/img/hero.webp" alt="Sérum Ignição FORJA iluminado por um feixe de luz laranja" width="1800" height="1350" fetchpriority="high">
+
+    <nav class="nav" aria-label="Principal">
+      <span class="logo">FORJA</span>
+      <div class="nav__links">
+        <a class="is-active" href="#top">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#ritual">Ritual</a>
+        <a href="#produtos">Kits</a>
+        <a href="#cta">Journal</a>
+      </div>
+      <a class="btn btn--ghost" href="#cta">Fale conosco</a>
+    </nav>
+
+    <div class="wrap hero__copy" id="top">
+      <h1>Pele forjada no calor</h1>
+      <p>— FORJA é skin care masculino de alta performance: limpeza, hidratação e defesa em três passos.</p>
+      <a class="btn btn--solid" href="#produtos">Ver produtos</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="band products" id="produtos">
+      <div class="wrap products__head">
+        <div>
+          <h2>Feito para quem não para</h2>
+          <p>Fórmulas curtas, texturas secas ao toque e embalagens que aguentam a mochila, a academia e a viagem.</p>
+        </div>
+        <div class="arrows">
+          <button class="arr arr--prev" id="prev" type="button" aria-label="Anterior"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <button class="arr" id="next" type="button" aria-label="Próximo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="rail" id="rail" aria-label="Produtos FORJA"></div>
+    </section>
+
+    <section class="band ritual" id="ritual">
+      <div class="wrap">
+        <h2>O ritual em três passos</h2>
+        <div class="steps" id="steps"></div>
+        <div class="stats">
+          <div>3 min<span>da limpeza à proteção, toda manhã</span></div>
+          <div>FPS 50<span>no hidratante diário com toque seco</span></div>
+          <div>0%<span>de fragrância sintética e de álcool secante</span></div>
+        </div>
+        <p class="note">Marca, produtos e preços fictícios, para demonstração.</p>
+      </div>
+    </section>
+
+    <section class="band cta" id="cta">
+      <div class="wrap">
+        <h2>Monte seu kit FORJA</h2>
+        <a class="btn" href="#produtos">Começar agora</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span class="logo">FORJA</span>
+      <span>Skin care masculino · São Paulo</span>
+      <span>Início · Produtos · Ritual · Contato</span>
+    </div>
+  </footer>
+</body>
+</html>

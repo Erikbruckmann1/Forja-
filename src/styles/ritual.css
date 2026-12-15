@@ -1,0 +1,11 @@
+.ritual { background: linear-gradient(180deg, #050303, #2a0603 60%, #8a1a07); }
+.ritual h2 { font-size: clamp(48px, 6.5vw, 84px); }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 2px; margin-top: 48px; border-radius: 24px; overflow: hidden; }
+.step { background: rgba(10,4,3,.72); padding: 34px 30px 38px; }
+.step b { font: 400 64px/1 var(--font-display); color: var(--org); }
+.step h3 { font-size: 34px; margin: 14px 0 8px; }
+.step p { color: #d9cbc4; margin: 0; }
+.stats { display: flex; flex-wrap: wrap; gap: clamp(24px, 6vw, 90px); margin-top: 64px; }
+.stats div { font: 400 clamp(56px, 7vw, 96px)/1 var(--font-display); }
+.stats span { display: block; font: 15px var(--font-body); color: #f1d6c9; max-width: 22ch; margin-top: 8px; }
+.note { font-size: 13px; color: #d8b5a6; margin-top: 28px; }
