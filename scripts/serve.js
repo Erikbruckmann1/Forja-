@@ -13,6 +13,8 @@ const MIME_TYPES = {
 };
 
 const NOT_FOUND_PAGE = join(ROOT, '404.html');
+// No GitHub Pages o site fica em /Forja-/; localmente, na raiz.
+const PAGES_BASE = '/Forja-/';
 
 const resolveSafePath = (urlPath) => {
   const relative = normalize(decodeURIComponent(urlPath.split('?')[0])).replace(/^([/\\])+/, '');
@@ -22,7 +24,7 @@ const resolveSafePath = (urlPath) => {
 
 const sendNotFound = async (res) => {
   try {
-    const page = await readFile(NOT_FOUND_PAGE);
+    const page = (await readFile(NOT_FOUND_PAGE, 'utf8')).replaceAll(PAGES_BASE, '/');
     res.writeHead(404, { 'Content-Type': MIME_TYPES['.html'] }).end(page);
   } catch {
     res.writeHead(404).end('Not found');
